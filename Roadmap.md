@@ -59,6 +59,6 @@ The order above is the **recommended sequence**, not a mandate. If real use surf
 
 ## Want to contribute?
 
-Pick a phase that's currently in progress (see the [[issue tracker](https://github.com/odmonster/FactoPlanno/issues)](../issues) or pinned discussions) and dig into the deliverables list in the [[full roadmap](https://github.com/odmonster/blob/main/docs/development-roadmap.md)](../blob/main/docs/development-roadmap.md). Each deliverable is scoped so it can be tackled mostly independently within its phase.
+Pick a phase that's currently in progress (see the [issue tracker](../issues) or pinned discussions) and dig into the deliverables list in the [full roadmap](../blob/main/docs/development-roadmap.md). Each deliverable is scoped so it can be tackled mostly independently within its phase.
 
-For the *why* behind any design decision, the [[Project Charter](https://github.com/odmonster/chat/Project-Charter)](Project-Charter) is the source of truth.
+For the *why* behind any design decision, the [Project Charter](Project-Charter) is the source of truth.
