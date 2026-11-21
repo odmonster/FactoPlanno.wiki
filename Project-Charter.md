@@ -36,7 +36,7 @@ Satisfactory rewards careful planning. A real factory is a long-term spatial com
 
 ### Motivation
 
-There are practical reasons (the existing tool is dead-ended) and personal ones (I work professionally in Unity / Unreal as a Game and Systems Designer, Tech Artist, and play way too much Satisfactory). This is not a speculative product, it's a tool the I actively want for my own use.
+There are practical reasons (the existing tool is dead-ended) and personal ones (I work professionally in Unity / Unreal as a Game and Systems Designer, Tech Artist, and play way too much Satisfactory). This is not a speculative product, it's a tool I actively want for my own use.
 
 ---
 
@@ -56,9 +56,9 @@ Three identity claims to combat scope drift:
 
 ## Audience
 
-The intended user is a **A Ficsit<sup><sup>TM</sup></sup> employee of any experience level who thoroughly plans before building.** They want a place to lay out their factory before committing in-game, with enough fidelity to trust the resulting plan but enough abstraction to work quickly, and assume some flexibility. They are comfortable with desktop tools and direct-manipulation interfaces; they are not necessarily developers.
+The intended user is a ** Ficsit<sup><sup>TM</sup></sup> employee of any experience level who thoroughly plans before building.** They want a place to lay out their factory before committing in-game, with enough fidelity to trust the resulting plan but enough abstraction to work quickly, and assume some flexibility. They are comfortable with desktop tools and direct-manipulation interfaces; they are not necessarily developers.
 
-The intended *contributor* is a an experienced, full-time Ficsit employee comfortable with a React/JavaScript stack, motivated by either loving the game or finds the canvas-tool an interesting idea in its own right.
+The intended *contributor* is an experienced, full-time Ficsit employee comfortable with a React/JavaScript stack, motivated by either loving the game or finds the canvas-tool an interesting idea in its own right.
 
 ---
 
@@ -68,7 +68,7 @@ These are the principles that every design decision so far has either followed o
 
 ### 1. Simplicity is the feature
 
-SaLT's appeal is that it is *not crowded*. FactoPlanno must protect that. Every system added has to earn its right to complexity, and where two designs concepts achieve the same outcome we go with the more minimal one. Learning how to use the tool should not be a challenge.
+SaLT's appeal is that it is *not crowded*. FactoPlanno must protect that. Every system added has to earn its right to complexity, and where two design concepts achieve the same outcome we go with the more minimal one. Learning how to use the tool should not be a challenge.
 
 ### 2. Loose and fast over strict and fiddly
 
